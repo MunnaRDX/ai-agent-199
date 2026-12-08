@@ -6,110 +6,247 @@
 <title>Muse AI — Personal Agent | Only Rs 199</title>
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: -apple-system, 'Segoe UI', Arial, sans-serif; background: #0b1026; color: #fff; line-height: 1.55; }
-.wrap { max-width: 560px; margin: 0 auto; padding: 28px 20px 40px; text-align: center; }
-.logo { font-size: 52px; font-weight: 800; letter-spacing: 1px; background: linear-gradient(90deg, #7dd3fc, #a78bfa, #f472b6, #7dd3fc); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 4s linear infinite; }
-.sub { font-size: 15px; letter-spacing: 4px; color: #94a3b8; text-transform: uppercase; margin-top: 2px; }
-.tagline { font-size: 24px; font-weight: 700; margin: 26px 0 8px; }
-.tagline span { background: linear-gradient(90deg, #fbbf24, #f472b6, #7dd3fc, #fbbf24); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 3s linear infinite; }
-.lead { color: #cbd5e1; font-size: 16px; }
-.price-card { background: linear-gradient(135deg, #1e293b, #312e81); border: 1px solid #475569; border-radius: 18px; padding: 22px; margin: 26px 0; animation: pulseGlow 2.5s ease-in-out infinite; }
-.price { font-size: 54px; font-weight: 800; color: #fbbf24; }
-.price small { font-size: 20px; color: #e2e8f0; }
-.only { display: inline-block; background: #fbbf24; color: #0b1026; font-weight: 800; padding: 4px 14px; border-radius: 999px; font-size: 14px; margin-top: 6px; animation: floatY 2s ease-in-out infinite; }
-h2 { font-size: 19px; margin: 26px 0 12px; color: #7dd3fc; }
-ul { list-style: none; text-align: left; }
-ul li { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; font-size: 16px; }
-ul li b { color: #a5b4fc; }
-.features { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.features div { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 14px 12px; font-size: 14px; text-align: left; }
-.features div b { display: block; color: #a5b4fc; font-size: 15px; margin-bottom: 2px; }
-.features div span { color: #cbd5e1; }
-.steps { text-align: left; }
-.steps div { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; font-size: 16px; }
-.steps div::before { font-weight: 800; color: #fbbf24; }
-.steps div:nth-child(1)::before { content: "1. "; }
-.steps div:nth-child(2)::before { content: "2. "; }
-.steps div:nth-child(3)::before { content: "3. "; }
-.contact { margin-top: 28px; background: #16a34a; color: #fff; font-weight: 700; font-size: 18px; padding: 14px 20px; border-radius: 999px; display: inline-block; text-decoration: none; animation: pulseGlow 2.5s ease-in-out infinite; }
-.note { margin-top: 22px; font-size: 13px; color: #64748b; }
+html { scroll-behavior: smooth; }
+body { font-family: -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; background: #fffaf3; color: #111827; line-height: 1.55; }
+a { text-decoration: none; }
+
+/* ---------- header ---------- */
+header { position: sticky; top: 0; z-index: 50; background: rgba(255,250,243,.92); backdrop-filter: blur(8px); border-bottom: 1px solid #f3e2cf; }
+.header-in { max-width: 960px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; }
+.logo { font-size: 24px; font-weight: 800; background: linear-gradient(90deg, #ec4899, #f97316, #ec4899); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 4s linear infinite; }
+.logo small { display: block; font-size: 10px; letter-spacing: 3px; color: #9a3412; -webkit-text-fill-color: #9a3412; text-transform: uppercase; margin-top: -4px; }
+.btn { display: inline-block; background: linear-gradient(90deg, #ec4899, #f97316); color: #fff; font-weight: 800; padding: 12px 24px; border-radius: 999px; font-size: 16px; box-shadow: 0 8px 20px rgba(236,72,153,.35); transition: transform .15s ease; }
+.btn:hover { transform: translateY(-2px) scale(1.02); }
+.btn-green { background: #16a34a; box-shadow: 0 8px 20px rgba(22,163,74,.35); animation: pulseGlow 2.5s ease-in-out infinite; }
+.header .btn { padding: 9px 18px; font-size: 14px; }
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+section { padding: 56px 0 8px; }
+h2 { font-size: 30px; font-weight: 800; text-align: center; margin-bottom: 8px; }
+.sub { text-align: center; color: #6b7280; font-size: 16px; max-width: 560px; margin: 0 auto 28px; }
+
+/* ---------- hero ---------- */
+.hero { text-align: center; padding: 56px 0 10px; }
+.badge { display: inline-block; background: #111827; color: #fbbf24; font-weight: 800; font-size: 13px; letter-spacing: 2px; padding: 6px 16px; border-radius: 999px; animation: floatY 2s ease-in-out infinite; }
+.hero h1 { font-size: 44px; font-weight: 800; line-height: 1.15; margin: 20px auto 14px; max-width: 720px; }
+.hero h1 .grad { background: linear-gradient(90deg, #ec4899, #f97316, #f59e0b, #ec4899); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 3s linear infinite; }
+.hero p.lead { font-size: 18px; color: #374151; max-width: 600px; margin: 0 auto 26px; }
+.hero-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; align-items: center; }
+.price-big { font-size: 40px; font-weight: 800; }
+.price-big small { font-size: 20px; color: #6b7280; }
+.trust { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
+.trust span { background: #fff; border: 1px solid #f3e2cf; border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 600; color: #374151; }
+
+/* ---------- chat mockup ---------- */
+.mock { max-width: 420px; margin: 40px auto 6px; background: #fff; border: 1px solid #f3e2cf; border-radius: 24px; box-shadow: 0 24px 50px rgba(154,52,18,.12); padding: 18px; text-align: left; }
+.mock-head { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #f3e2cf; padding-bottom: 12px; margin-bottom: 14px; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg, #ec4899, #f97316); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 17px; }
+.mock-head b { font-size: 15px; }
+.mock-head span { display: block; font-size: 12px; color: #16a34a; font-weight: 600; }
+.msg { max-width: 82%; padding: 10px 14px; border-radius: 16px; font-size: 14.5px; margin-bottom: 10px; animation: fadeUp .6s ease both; }
+.msg.user { background: #111827; color: #fff; margin-left: auto; border-bottom-right-radius: 4px; }
+.msg.agent { background: #fff1e6; color: #1f2937; border-bottom-left-radius: 4px; }
+.msg:nth-child(2) { animation-delay: .15s; }
+.msg:nth-child(3) { animation-delay: .35s; }
+.msg:nth-child(4) { animation-delay: .55s; }
+.msg:nth-child(5) { animation-delay: .75s; }
+
+/* ---------- features ---------- */
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.features div { background: #fff; border: 1px solid #f3e2cf; border-radius: 16px; padding: 18px 16px; transition: transform .15s ease, box-shadow .15s ease; }
+.features div:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(154,52,18,.12); }
+.features .icon { font-size: 28px; display: block; margin-bottom: 8px; }
+.features b { display: block; font-size: 16px; margin-bottom: 3px; }
+.features span { color: #6b7280; font-size: 14px; }
+
+/* ---------- pc hero ---------- */
+.pc-hero { border-radius: 22px; padding: 3px; background: linear-gradient(90deg, #ec4899, #a78bfa, #38bdf8, #f59e0b, #ec4899); background-size: 300% 100%; animation: shine 4s linear infinite, pulseGlow 2.5s ease-in-out infinite; max-width: 720px; margin: 0 auto; }
+.pc-hero-inner { background: #111827; border-radius: 19px; padding: 30px 22px; text-align: center; color: #fff; }
+.pc-icon { font-size: 54px; display: inline-block; animation: floatY 2.5s ease-in-out infinite; }
+.pc-hero b { display: block; font-size: 24px; margin: 8px 0 6px; }
+.pc-hero span { color: #cbd5e1; font-size: 15.5px; }
+
+/* ---------- included ---------- */
+.included { max-width: 640px; margin: 0 auto; background: #fff; border: 1px solid #f3e2cf; border-radius: 20px; padding: 8px 22px; }
+.included li { list-style: none; padding: 14px 0; border-bottom: 1px solid #fdf0dd; font-size: 16px; }
+.included li:last-child { border-bottom: none; }
+.included li::before { content: "✓ "; color: #16a34a; font-weight: 800; }
+.included b { color: #111827; }
+
+/* ---------- steps ---------- */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.steps div { background: #fff; border: 1px solid #f3e2cf; border-radius: 16px; padding: 20px 18px; }
+.steps .num { width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, #ec4899, #f97316); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; }
+.steps b { display: block; margin-bottom: 4px; font-size: 16px; }
+.steps span { color: #6b7280; font-size: 14.5px; }
+
+/* ---------- faq ---------- */
+.faq { max-width: 720px; margin: 0 auto; }
+.faq details { background: #fff; border: 1px solid #f3e2cf; border-radius: 14px; padding: 16px 18px; margin-bottom: 10px; }
+.faq summary { font-weight: 700; cursor: pointer; font-size: 16px; }
+.faq p { color: #4b5563; font-size: 15px; margin-top: 8px; }
+
+/* ---------- pricing ---------- */
+.pricing { max-width: 520px; margin: 0 auto; background: #111827; color: #fff; border-radius: 24px; padding: 34px 26px; text-align: center; box-shadow: 0 24px 50px rgba(17,24,39,.25); }
+.pricing .only { display: inline-block; background: #fbbf24; color: #111827; font-weight: 800; font-size: 13px; letter-spacing: 2px; padding: 5px 14px; border-radius: 999px; animation: floatY 2s ease-in-out infinite; }
+.pricing .amount { font-size: 64px; font-weight: 800; margin: 14px 0 4px; }
+.pricing .amount small { font-size: 24px; color: #9ca3af; }
+.pricing p { color: #cbd5e1; font-size: 15px; margin-bottom: 22px; }
+.pricing ul { list-style: none; text-align: left; max-width: 340px; margin: 0 auto 24px; }
+.pricing li { padding: 7px 0; font-size: 15.5px; }
+.pricing li::before { content: "✓ "; color: #4ade80; font-weight: 800; }
+
+footer { text-align: center; padding: 44px 20px 36px; color: #9ca3af; font-size: 13px; }
+
+/* ---------- animation ---------- */
 @keyframes shine { to { background-position: 200% center; } }
-@keyframes pulseGlow { 0%, 100% { box-shadow: 0 0 0 rgba(251, 191, 36, 0); } 50% { box-shadow: 0 0 30px rgba(251, 191, 36, .35); } }
+@keyframes pulseGlow { 0%, 100% { box-shadow: 0 8px 20px rgba(22,163,74,.35); } 50% { box-shadow: 0 8px 34px rgba(22,163,74,.6); } }
 @keyframes floatY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-.pc-hero { border-radius: 18px; padding: 3px; background: linear-gradient(90deg, #f472b6, #a78bfa, #7dd3fc, #fbbf24, #f472b6); background-size: 300% 100%; animation: shine 4s linear infinite, pulseGlow 2.5s ease-in-out infinite; margin: 26px 0; }
-.pc-hero-inner { background: #0f172a; border-radius: 15px; padding: 20px 16px; }
-.pc-hero .pc-icon { font-size: 44px; display: inline-block; animation: floatY 2.5s ease-in-out infinite; }
-.pc-hero b { display: block; font-size: 19px; color: #fff; margin: 6px 0 4px; }
-.pc-hero span { color: #cbd5e1; font-size: 15px; }
-.features div, ul li, .steps div { animation: fadeUp .6s ease both; }
-.features div:nth-child(2) { animation-delay: .05s; }
-.features div:nth-child(3) { animation-delay: .1s; }
-.features div:nth-child(4) { animation-delay: .15s; }
-.features div:nth-child(5) { animation-delay: .2s; }
-.features div:nth-child(6) { animation-delay: .25s; }
-.features div:nth-child(7) { animation-delay: .3s; }
-.features div:nth-child(8) { animation-delay: .35s; }
-.features div:nth-child(9) { animation-delay: .4s; }
-.features div:nth-child(10) { animation-delay: .45s; }
-.features div:nth-child(11) { animation-delay: .5s; }
-.features div:nth-child(12) { animation-delay: .55s; }
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.in { opacity: 1; transform: translateY(0); }
+@media (max-width: 560px) {
+  .hero h1 { font-size: 32px; }
+  h2 { font-size: 25px; }
+  .pricing .amount { font-size: 52px; }
+}
 </style>
 </head>
 <body>
+
+<header>
+  <div class="header-in">
+    <div class="logo">Muse<small>Personal AI Agent</small></div>
+    <a class="btn" href="https://wa.me/923119636106?text=Hi%20sir%20i%20need%20muse%20AI%20agent%20Account">Order — Rs 199</a>
+  </div>
+</header>
+
 <div class="wrap">
-  <div class="logo">Muse</div>
-  <div class="sub">Personal AI Agent</div>
 
-  <p class="tagline">Your Own AI Agent<br><span>Only Rs 199!</span></p>
-  <p class="lead">An AI agent for study, work and everyday questions — running on its own personal computer.</p>
+  <!-- HERO -->
+  <div class="hero">
+    <span class="badge">★ LIMITED OFFER ★</span>
+    <h1>Your Personal AI Agent —<br>With Its <span class="grad">Own Computer</span></h1>
+    <p class="lead">A full AI agent account on <b>your own email address</b>, with its own personal computer and <b>1 billion tokens</b> included. For study, work and everyday life.</p>
+    <div class="hero-cta">
+      <a class="btn btn-green" href="https://wa.me/923119636106?text=Hi%20sir%20i%20need%20muse%20AI%20agent%20Account">Order on WhatsApp</a>
+      <div class="price-big"><small>Rs</small> 199</div>
+    </div>
+    <div class="trust">
+      <span>✓ Full account on your email</span>
+      <span>✓ Own personal computer</span>
+      <span>✓ 1 billion tokens</span>
+      <span>✓ Chat + voice</span>
+    </div>
 
-  <div class="price-card">
-    <div class="price"><small>Rs</small> 199</div>
-    <div class="only">LIMITED OFFER</div>
+    <div class="mock">
+      <div class="mock-head">
+        <div class="avatar">M</div>
+        <div><b>Your AI Agent</b><span>● online — ready to help</span></div>
+      </div>
+      <div class="msg user">I have a maths quiz tomorrow. Help me prepare!</div>
+      <div class="msg agent">Done! I made you a full study guide with practice questions. Want a quick test now?</div>
+      <div class="msg user">Also make a website for my shop.</div>
+      <div class="msg agent">Your website is ready — I wrote the product descriptions too. Sending you the link now.</div>
+    </div>
   </div>
 
-  <div class="pc-hero"><div class="pc-hero-inner">
-    <span class="pc-icon">💻</span>
-    <b>Your agent has its OWN personal computer</b>
-    <span>A full computer, just for your AI agent — always ready, always yours.</span>
-  </div></div>
+  <!-- FEATURES -->
+  <section class="reveal">
+    <h2>What your AI Agent can do</h2>
+    <p class="sub">One agent for almost everything — study, work, business and daily life.</p>
+    <div class="features">
+      <div><span class="icon">💬</span><b>Chat &amp; Voice</b><span>Talk naturally, in English, Urdu or other languages</span></div>
+      <div><span class="icon">🎓</span><b>Study Help</b><span>Explains any topic, makes notes, quizzes and exam prep</span></div>
+      <div><span class="icon">✍️</span><b>Writing</b><span>Essays, assignments, emails, CVs and messages</span></div>
+      <div><span class="icon">📄</span><b>Documents</b><span>Creates PDFs, Word docs, spreadsheets and presentations</span></div>
+      <div><span class="icon">🌐</span><b>Websites &amp; Apps</b><span>Builds your own website, app or online tool</span></div>
+      <div><span class="icon">💻</span><b>Coding Help</b><span>Learn to code, fix bugs and build programs</span></div>
+      <div><span class="icon">🔎</span><b>Web Research</b><span>Searches the web and explains anything in simple words</span></div>
+      <div><span class="icon">🗓️</span><b>Planning &amp; Reminders</b><span>Timetables, daily plans, goals and reminders</span></div>
+      <div><span class="icon">🎨</span><b>Images &amp; Videos</b><span>Creates pictures, edits photos and makes videos</span></div>
+      <div><span class="icon">🗣️</span><b>Language Learning</b><span>Practice English, German and other languages</span></div>
+      <div><span class="icon">🛒</span><b>Everyday Help</b><span>Shopping, travel, flights, hotels and recipes</span></div>
+      <div><span class="icon">🏋️</span><b>Fitness &amp; Health</b><span>Workout plans, diet ideas and healthy routines</span></div>
+    </div>
+  </section>
 
-  <h2>What you get</h2>
-  <ul>
-    <li><b>Full account on YOUR email address</b> — the account is created on your own email</li>
-    <li><b>1 billion tokens</b> included</li>
-    <li><b>Chat + voice agent</b> — talk to your AI agent your way</li>
-    <li><b>Study help</b> — notes, guides and easy explanations</li>
-    <li><b>Writing &amp; planning</b> — assignments, messages and plans</li>
-  </ul>
+  <!-- PC HERO -->
+  <section class="reveal">
+    <div class="pc-hero"><div class="pc-hero-inner">
+      <span class="pc-icon">💻</span>
+      <b>Your agent has its OWN personal computer</b>
+      <span>A full computer, just for your AI agent — always ready, always yours.<br>It can build, save, search and work for you, day and night.</span>
+    </div></div>
+  </section>
 
-  <h2>What your AI Agent can do</h2>
-  <div class="features">
-    <div><b>Chat &amp; Voice</b><span>Talk naturally, in English, Urdu or other languages</span></div>
-    <div><b>Study Help</b><span>Explains any topic, makes notes, quizzes and exam prep</span></div>
-    <div><b>Writing</b><span>Essays, assignments, emails, CVs and messages</span></div>
-    <div><b>Documents</b><span>Creates PDFs, Word docs, spreadsheets and presentations</span></div>
-    <div><b>Websites &amp; Apps</b><span>Builds your own website, app or online tool</span></div>
-    <div><b>Coding Help</b><span>Learn to code, fix bugs and build programs</span></div>
-    <div><b>Web Research</b><span>Searches the web and explains anything in simple words</span></div>
-    <div><b>Planning &amp; Reminders</b><span>Timetables, daily plans, goals and reminders</span></div>
-    <div><b>Images &amp; Videos</b><span>Creates pictures, edits photos and makes videos</span></div>
-    <div><b>Language Learning</b><span>Practice English, German and other languages</span></div>
-    <div><b>Everyday Help</b><span>Shopping, travel, flights, hotels and recipes</span></div>
-    <div><b>Fitness &amp; Health</b><span>Workout plans, diet ideas and healthy routines</span></div>
-  </div>
+  <!-- INCLUDED -->
+  <section class="reveal">
+    <h2>What you get</h2>
+    <p class="sub">Everything is included in one simple price.</p>
+    <ul class="included">
+      <li><b>Full account on YOUR email address</b> — the account is created on your own email</li>
+      <li><b>Your agent's own personal computer</b> — a full computer, just for your agent</li>
+      <li><b>1 billion tokens</b> included</li>
+      <li><b>Chat + voice agent</b> — talk to your AI agent your way</li>
+      <li><b>Works in English, Urdu</b> and many other languages</li>
+      <li><b>Study, writing, planning</b> and much more</li>
+    </ul>
+  </section>
 
-  <h2>How to order</h2>
-  <div class="steps">
-    <div>Contact us on WhatsApp and confirm your order</div>
-    <div>Pay Rs 199</div>
-    <div>Your full account will be created on your email address</div>
-  </div>
+  <!-- STEPS -->
+  <section class="reveal">
+    <h2>How to order</h2>
+    <p class="sub">Three simple steps — no forms, no waiting in line.</p>
+    <div class="steps">
+      <div><div class="num">1</div><b>Message us on WhatsApp</b><span>Tap the green button. The message is already written for you — just press send.</span></div>
+      <div><div class="num">2</div><b>Pay Rs 199</b><span>Confirm your order and pay the simple one-time price.</span></div>
+      <div><div class="num">3</div><b>Get your account</b><span>Your full account is created on your own email address, ready to use.</span></div>
+    </div>
+  </section>
 
-  <a class="contact" href="https://wa.me/923119636106?text=Hi%20sir%20i%20need%20muse%20AI%20agent%20Account">Order on WhatsApp: 0311 9636106</a>
+  <!-- FAQ -->
+  <section class="reveal">
+    <h2>Questions? Answered.</h2>
+    <p class="sub">Everything you need to know before you order.</p>
+    <div class="faq">
+      <details><summary>What exactly do I get for Rs 199?</summary><p>A full AI agent account created on your own email address, your agent's own personal computer, and 1 billion tokens included.</p></details>
+      <details><summary>How do I order?</summary><p>Tap any green WhatsApp button on this page. The message "Hi sir i need muse AI agent Account" is already typed — just press send, confirm, and pay Rs 199.</p></details>
+      <details><summary>What can the agent do for me?</summary><p>Study help, writing, documents, websites, coding, web research, planning, images and videos, language learning, and everyday help like shopping and travel.</p></details>
+      <details><summary>Which languages does it speak?</summary><p>English, Urdu, and many other languages — by chat or voice, whichever you prefer.</p></details>
+      <details><summary>Is this an official Meta offer?</summary><p>No. Muse is a product of Meta. This is a reseller offer, not an official Meta offer.</p></details>
+    </div>
+  </section>
 
-  <p class="note">Muse is a product of Meta. This is a reseller offer, not an official Meta offer.</p>
+  <!-- PRICING -->
+  <section class="reveal">
+    <div class="pricing">
+      <span class="only">LIMITED OFFER</span>
+      <div class="amount"><small>Rs</small> 199</div>
+      <p>One simple price. Everything included.</p>
+      <ul>
+        <li>Full account on your email</li>
+        <li>Agent's own personal computer</li>
+        <li>1 billion tokens included</li>
+        <li>Chat + voice, English &amp; Urdu</li>
+      </ul>
+      <a class="btn btn-green" href="https://wa.me/923119636106?text=Hi%20sir%20i%20need%20muse%20AI%20agent%20Account">Order on WhatsApp: 0311 9636106</a>
+    </div>
+  </section>
+
 </div>
+
+<footer>
+  Muse is a product of Meta. This is a reseller offer, not an official Meta offer.
+</footer>
+
+<script>
+var io = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(function(el) { io.observe(el); });
+</script>
 </body>
 </html>
