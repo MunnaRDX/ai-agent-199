@@ -105,6 +105,8 @@ footer { text-align: center; padding: 44px 20px 36px; color: #9ca3af; font-size:
 @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
 .reveal { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.in { opacity: 1; transform: translateY(0); }
+.demo-wrap { max-width: 400px; margin: 0 auto; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 50px rgba(154,52,18,.18); border: 1px solid #f3e2cf; background: #000; }
+.demo-wrap video { width: 100%; display: block; aspect-ratio: 9/16; }
 @media (max-width: 560px) {
   .hero h1 { font-size: 32px; }
   h2 { font-size: 25px; }
@@ -150,6 +152,17 @@ footer { text-align: center; padding: 44px 20px 36px; color: #9ca3af; font-size:
       <div class="msg agent">Your website is ready — I wrote the product descriptions too. Sending you the link now.</div>
     </div>
   </div>
+
+  <!-- DEMO VIDEO -->
+  <section class="reveal">
+    <h2>Watch the Demo ▶️</h2>
+    <p class="sub">See everything your AI agent can do — explained in Urdu, in under 2 minutes.</p>
+    <div class="demo-wrap">
+      <video controls preload="metadata" poster="demo-poster.jpg" playsinline>
+        <source src="demo-video.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
 
   <!-- FEATURES -->
   <section class="reveal">
